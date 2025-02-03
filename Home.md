@@ -1,0 +1,1 @@
+Edusuite is a program to educate children, made with Godot 4 and it is free software, as in freedom.
